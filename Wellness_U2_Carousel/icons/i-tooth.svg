@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<g stroke="#102A56" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+<path d="M52 76 Q50 36 90 36 Q108 36 120 48 Q132 36 150 36 Q190 38 186 80 Q184 112 172 140 Q164 162 162 194 Q160 218 146 218 Q132 218 130 194 Q128 168 120 168 Q112 168 110 194 Q108 218 94 218 Q80 218 78 194 Q76 162 68 140 Q54 112 52 76 Z" fill="#FFFFFF"/>
+<path d="M94 112 Q120 136 146 112" fill="none"/>
+</g>
+<circle cx="96" cy="88" r="7" fill="#102A56"/><circle cx="144" cy="88" r="7" fill="#102A56"/>
+<circle cx="76" cy="108" r="9" fill="#E83D3D"/><circle cx="164" cy="108" r="9" fill="#E83D3D"/>
+</svg>

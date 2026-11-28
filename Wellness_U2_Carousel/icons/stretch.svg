@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<g stroke="#102A56" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+<path d="M30 206 Q120 198 212 206 L210 222 Q120 214 32 222 Z" fill="#E83D3D"/>
+<path d="M118 112 L116 156 M116 156 L78 204 M116 156 L168 176 L170 204" fill="none"/>
+<path d="M118 118 L78 64 M118 118 L160 66" fill="none"/>
+<circle cx="120" cy="82" r="20" fill="#F6E49B"/>
+</g>
+</svg>

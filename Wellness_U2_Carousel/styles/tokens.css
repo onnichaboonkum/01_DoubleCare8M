@@ -1,0 +1,21 @@
+/* สีและฟอนต์ทั้งหมดของซีรีส์ — แก้ที่นี่ที่เดียว */
+@font-face { font-family: "Plex Thai"; src: url("../fonts/IBMPlexSansThai-Medium.ttf") format("truetype"); font-weight: 500; }
+@font-face { font-family: "Plex Thai"; src: url("../fonts/IBMPlexSansThai-Bold.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "DM Serif"; src: url("../fonts/DMSerifDisplay-Regular.ttf") format("truetype"); font-weight: 400; }
+
+:root {
+  --marine: #102A56;
+  --red: #E83D3D;
+  --yellow: #F6E49B;
+  --cream: #F7F2E8;
+  --white: #FFFFFF;
+  --marine-80: rgba(16, 42, 86, .80);
+  --cream-85: rgba(247, 242, 232, .85);
+
+  --thai: "Plex Thai", sans-serif;
+  --serif: "DM Serif", "Plex Thai", serif;
+
+  --radius: 28px;
+  --shadow-off: 10px;
+  --stroke: 6px;
+}
